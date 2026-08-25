@@ -1,0 +1,17 @@
+#include <iostream>
+
+using namespace std;
+
+
+int main(){
+
+    int t; cin >> t;
+    while(t--){
+        int x, y; cin >> x >> y;
+        x%y == 0? cout << "YES" : cout << "NO";
+        cout << '\n';
+    }
+
+
+    return 0;
+}

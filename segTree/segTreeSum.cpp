@@ -35,7 +35,7 @@ void update(int v, int tl, int tr, int pos, int newv){
         if (pos <= tm){
             update(v*2, tl, tm, pos, newv);
         } else {
-            update(v*+1, tm+1, tr, pos, newv);
+            update(2*v+1, tm+1, tr, pos, newv);
         }
 
         segT[v] = segT[v*2] + segT[v*2+1];

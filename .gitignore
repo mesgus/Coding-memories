@@ -1,7 +1,22 @@
-testes.cpp
-output
-.vscode
+# --- Executáveis gerados pelo g++ (arquivos sem extensão) ---
+# Ignora tudo, reinclui pastas e arquivos com extensão.
+*
+!*/
+!*.*
+
+# --- Outros artefatos de build ---
 *.exe
-teste.md
-quick.cpp
+*.out
+*.o
+*.bin
+build/
+output
+
+# --- Editor ---
+.vscode
+
+# --- Rascunhos locais ---
+testes.cpp
 template.cpp
+quick.cpp
+teste.md
